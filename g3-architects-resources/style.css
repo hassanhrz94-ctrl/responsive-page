@@ -81,6 +81,20 @@ main> section{
     align-items: center;
 
 }
+#feature-section title{ border: 5px solid #ff900e;
+    padding:20px ;
+
+    
+}
+.feature-card{
+    padding: 20px;
+    box-shadow: 0 4px 30px 0 rgba(0, 0, 0, 0.06);
+}
+.feature-card , .featue-title{
+    font-weight: 600;
+    font-size: 1.25;
+    
+}
 .team-img-container{
     display: grid;
     grid-template-columns:repeat(2,1fr);
@@ -129,21 +143,48 @@ main> section{
     margin-top: 10px;
 
 }
+/* sponsors realated */
+.sponsor-info{
+    max-width: 540px;
+    margin: 50px auto;
+    text-align: center;
+}
+.sponsor-companies{
+    display: grid;
+    grid-template-columns: repeat(5,1fr);
+    margin-left: 200px;
+}
+.sponsor-companies img{
+    filter: grayscale(100%);
+}
+/* footer section */
+.
 
-    
-}\
 /* responsive media querry */
 @media screen and ( max-width:576px) {
     .Navbar, .nav-links, 
     .teams{
         flex-direction: column;
     }
-    .team-img-container{
+    .team-img-container,.fact-container
+    ,.sponsor-companies{
         grid-template-columns: repeat(1,1fr);
     }
     .our-features{
         margin: 20px;
     }
+.fact-container,{
+    justify-content: center;
+    gap: 24px;
+}
+.sponsor-companies{
+    justify-content: center;
+    gap: 50px;
+    margin-right: 200px;
+}
+.sponsor-companies , .fact-container{
+    grid-template-columns: repeat(1,1fr);
+}
 }
 /* medium size device */
 @media screen and (min-width:576px) and(max-width:992px) {
